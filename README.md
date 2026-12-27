@@ -1,44 +1,54 @@
-\<p align="center">
-&#x20; \<img src="banner.png" width="100%" alt="Hi, I'm Shalini Priiya | Learn Build Innovate" />
-\</p>
+ <p align="center">
+  <img src="banner.png" width="100%" alt="Shalini Priiya | Learn • Build • Innovate" />
+</p>
 
-\<h3 align="center">B.Tech ECE Graduate | 2026 | CGPA: 8.98\</h3>
+<h2 align="center">Hi, I'm Shalini Priiya! 👋</h2>
 
-\<p align="center">   \<b>Aspiring Software Developer | Open to Entry-Level Opportunities\</b> \</p>
+<h3 align="center">Aspiring Software Developer | Java Full Stack Enthusiast</h3>
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/shalini-priiya-gandavarapu-528526275](https://www.linkedin.com/in/shalini-priiya-gandavarapu-528526275)">LinkedIn\</a>   \&nbsp; • \&nbsp;   \<a href="mailto\:gandavarapushalinipriiya\@gmail.com">Email\</a> \</p>
+<p align="center">
+  <b>B.Tech ECE (2026) | CGPA: 8.98</b>
+</p>
+
+<p align="center">
+  Turning ideas into meaningful software solutions.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shalini-priiya-gandavarapu-528526275">LinkedIn</a>
+  &nbsp; • &nbsp;
+  <a href="mailto:gandavarapushalinipriiya@gmail.com">Email</a>
+</p>
 
 ---
 
 ## 👩‍💻 About Me
 
-I am an Electronics and Communication Engineering graduate with a strong interest in software development. I am a quick and adaptable learner who enjoys exploring new technologies, solving problems and building practical applications.
+- 🎓 2026 Electronics and Communication Engineering graduate.
+- 💻 Interested in Java Full Stack Development and Software Engineering.
+- 🚀 Hands-on experience building projects using Java, Spring Boot, React and MySQL.
+- 🧠 Enjoy solving problems and continuously improving my technical skills.
+- 🌱 Always ready to learn, build and contribute.
 
-With hands-on project experience in Java, Spring Boot, React and MySQL, I am continuously working to strengthen my technical skills and turn ideas into meaningful solutions.
+## 🛠️ Technical Skills
+
+<p align="center">
+  <img src="skills.png" width="75%" alt="My Technical Skills" />
+</p>
+
+- **Programming:** Java, JavaScript
+- **Backend:** Spring Boot, Servlets, JSP, JDBC, REST APIs
+- **Frontend:** HTML, CSS, Bootstrap, React
+- **Database:** MySQL
+- **Tools:** Git, GitHub
 
 ## 🚀 Featured Projects
 
-| Project                                                                          | Description                                                                                                     | Technologies                                |
-| :------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------- | :------------------------------------------ |
-| [**RevisionRadar**](https://github.com/ShaliniPriiya-JFS/revisionradar-frontend) | A smart revision planner that helps students schedule and track topic revisions.                                | Spring Boot, React, JDBC, MySQL             |
-| **SkillSwap**                                                                    | A skill exchange platform featuring user matching, exchange requests, session scheduling and progress tracking. | Java, Servlets, JSP, JDBC, MySQL, Bootstrap |
-| [**ShelfMate**](https://github.com/ShaliniPriiya-JFS/Java_Console_Projects)      | A console-based library management application demonstrating Core Java and OOP concepts.                        | Java, OOP                                   |
-
-## 💻 Technical Skills
-
-\<p align="center">
-&#x20; \<img src="skills.png" width="85%" alt="My Technical Skills" />
-\</p>
-
-**Programming:** Java, JavaScript
-
-**Backend:** Spring Boot, Servlets, JSP, JDBC, REST APIs
-
-**Frontend:** HTML, CSS, Bootstrap, React
-
-**Database:** MySQL
-
-**Tools:** Git, GitHub
+| Project | Description | Technologies |
+|---|---|---|
+| [RevisionRadar](https://github.com/ShaliniPriiya-JFS/revisionradar-frontend) | Smart revision planner to schedule and track topic revisions. | Spring Boot, React, JDBC, MySQL |
+| **SkillSwap** | Platform for exchanging skills through matching, requests and scheduled sessions. | Java, Servlets, JSP, JDBC, MySQL |
+| [ShelfMate](https://github.com/ShaliniPriiya-JFS/Java_Console_Projects) | Console-based library management system demonstrating OOP concepts. | Core Java, OOP |
 
 ## 🎓 Education
 
@@ -48,19 +58,21 @@ P.B.R. Visvodaya Institute of Technology & Science
 
 2022 – 2026 | **CGPA: 8.98**
 
-## 🏅 Internship & Experience
+## 🏅 Internship
 
 **Deloitte Virtual Internship**
 
 ## 🌟 Strengths
 
 - Quick and adaptable learner
-- Problem-solving and logical thinking
-- Continuous learning and improvement
+- Logical thinking and problem-solving
+- Continuous learning mindset
 - Teamwork and collaboration
 
 ---
 
-\<p align="center">   \<b>✨ Learn • Build • Innovate • Grow ✨\</b> \</p>
+<h3 align="center">✨ Learn • Build • Innovate • Grow ✨</h3>
 
-\<p align="center">   \<i>Turning ideas into impact, one project at a time.\</i> \</p>
+<p align="center">
+  Thanks for visiting my GitHub profile! 😊
+</p>
