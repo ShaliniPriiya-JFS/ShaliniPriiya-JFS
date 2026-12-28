@@ -1,73 +1,26 @@
-&#x20;\<p align="center">   \<img src="banner.png" width="100%" alt="Shalini Priiya | Learn Build Innovate" /> \</p>
+<p align="center"><img src="banner.png" width="100%" alt="Hi, I'm Shalini Priiya. Learn, Build, Innovate" /></p>
+<h3 align="center">B.Tech ECE 2026 Graduate | CGPA 8.98</h3>
+<p align="center"><b>Open to entry-level opportunities in the IT industry</b></p>
 
-\<h2 align="center">Hi, I'm Shalini Priiya! 👋\</h2>
-
-\<h3 align="center">Aspiring Software Developer | Java Full Stack Enthusiast\</h3>
-
-\<p align="center">   \<b>B.Tech ECE (2026) | CGPA: 8.98\</b> \</p>
-
-\<p align="center">   Turning ideas into meaningful software solutions. \</p>
-
-\<p align="center">   \<a href="[https://www.linkedin.com/in/shalini-priiya-gandavarapu-528526275](https://www.linkedin.com/in/shalini-priiya-gandavarapu-528526275)">LinkedIn\</a>   \&nbsp; | \&nbsp;   \<a href="mailto\:gandavarapushalinipriiya\@gmail.com">Email\</a> \</p>
+<p align="center">🔗 <a href="https://www.linkedin.com/in/shalini-priiya-gandavarapu-528526275"><b>LinkedIn</b></a> &nbsp;|&nbsp; 📧 <a href="mailto:gandavarapushalinipriiya@gmail.com"><b>Email</b></a></p>
 
 ---
 
-## 👩‍💻 About Me
+I am a quick and adaptable learner with hands-on project experience in **Java, Spring Boot, React and MySQL**. I enjoy turning everyday problems into working software.
 
-I am a 2026 Electronics and Communication Engineering graduate with a strong interest in software development and technology.
+## 🚀 Projects
 
-I am a quick and adaptable learner with hands-on project experience in Java, Spring Boot, React and MySQL. I enjoy solving problems, exploring new technologies and transforming ideas into practical applications.
+| Project | What it does | Built with |
+|---|---|---|
+| **[RevisionRadar](https://github.com/ShaliniPriiya-JFS/revisionradar-frontend)** | Helps students schedule and track topic revisions using REST APIs | Spring Boot, React, MySQL |
+| **SkillSwap** | Matches users with reciprocal skill interests; handles exchange requests, session scheduling and progress tracking | Servlets, JSP, JDBC, MySQL, Bootstrap |
+| **[ShelfMate](https://github.com/ShaliniPriiya-JFS/Java_Console_Projects)** | Console-based library management system | Java, OOP |
 
-I am always excited to learn, build and contribute to meaningful projects.
-
-## 🚀 Featured Projects
-
-| Project                                                                          | Description                                                                                              | Technologies                                |
-| -------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
-| [**RevisionRadar**](https://github.com/ShaliniPriiya-JFS/revisionradar-frontend) | Smart revision planner that helps students schedule and track topic revisions.                           | Spring Boot, React, JDBC, MySQL             |
-| **SkillSwap**                                                                    | Skill exchange platform with user matching, exchange requests, session scheduling and progress tracking. | Java, Servlets, JSP, JDBC, MySQL, Bootstrap |
-| [**ShelfMate**](https://github.com/ShaliniPriiya-JFS/Java_Console_Projects)      | Console-based library management system demonstrating Java and OOP concepts.                             | Core Java, OOP                              |
-
-## 💻 Technical Skills
-
-\<p align="center">
-&#x20; \<img src="skills.png" width="75%" alt="Technical Skills" />
-\</p>
-
-**Programming:** Java, JavaScript
-
-**Backend:** Spring Boot, Servlets, JSP, JDBC, REST APIs
-
-**Frontend:** HTML, CSS, Bootstrap, React
-
-**Database:** MySQL
-
-**Tools:** Git, GitHub
+## 💻 Skills
+<p align="center"><img src="skills.png" width="100%" alt="Java, Spring Boot, Servlets, JSP, JDBC, React, MySQL, HTML, CSS, Bootstrap, REST APIs" /></p>
 
 ## 🎓 Education
+- **B.Tech, ECE**, P.B.R. Visvodaya Institute of Technology & Science (2022 to 2026)
 
-**Bachelor of Technology – Electronics and Communication Engineering**
-
-P.B.R. Visvodaya Institute of Technology & Science
-
-2022 – 2026 | **CGPA: 8.98**
-
-## 🏅 Internship
-
-**Deloitte Virtual Internship**
-
-## 🌟 Strengths
-
-- Quick and adaptable learner
-- Problem-solving and logical thinking
-- Willingness to learn new technologies
-- Teamwork and collaboration
-
----
-
-\<h3 align="center">✨ Learn • Build • Innovate • Grow ✨\</h3>
-
-\<p align="center">
-&#x20; Thank you for visiting my GitHub profile! 😊
-\</p>
+<p align="center"><b>Learn, Build & Grow! 🚀</b></p>
 
